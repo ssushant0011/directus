@@ -37,8 +37,8 @@
 		"date-fns": "4.1.0",
 		"fs-extra": "11.3.0",
 		"joi": "17.13.3",
-		"js-yaml": "4.1.0",
-		"lodash-es": "4.17.21",
+		"js-yaml": "4.1.1",
+		"lodash-es": "4.17.23",
 		"micromustache": "8.0.3"
 	},
 	"devDependencies": {
@@ -51,7 +51,7 @@
 		"@types/node": "22.13.8",
 		"@types/tmp": "0.2.6",
 		"@vitest/coverage-v8": "2.1.9",
-		"tmp": "0.2.3",
+		"tmp": "0.2.4",
 		"tsup": "8.4.0",
 		"typescript": "5.8.2",
 		"vitest": "2.1.9",
