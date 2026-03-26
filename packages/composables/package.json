@@ -29,8 +29,8 @@
 	"dependencies": {
 		"@directus/constants": "workspace:*",
 		"@directus/utils": "workspace:*",
-		"axios": "1.8.4",
-		"lodash-es": "4.17.21",
+		"axios": "1.13.5",
+		"lodash-es": "4.17.23",
 		"nanoid": "5.1.2"
 	},
 	"devDependencies": {
